@@ -1,0 +1,50 @@
+{
+    "results": {
+        "tool": {
+            "name": "pytest",
+            "version": "8.4.1"
+        },
+        "summary": {
+            "tests": 3,
+            "passed": 2,
+            "failed": 1,
+            "skipped": 0,
+            "pending": 0,
+            "other": 0,
+            "start": 1783136404.985618,
+            "stop": 1783136405.0169473
+        },
+        "tests": [
+            {
+                "name": "test_outputs.py::test_report_exists",
+                "status": "passed",
+                "duration": 0.0006552079999995186,
+                "start": 1783136405.0057335,
+                "stop": 1783136405.006693,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_schema",
+                "status": "passed",
+                "duration": 0.0005369579999996432,
+                "start": 1783136405.006869,
+                "stop": 1783136405.0075772,
+                "retries": 0,
+                "file_path": "test_outputs.py"
+            },
+            {
+                "name": "test_outputs.py::test_report_values",
+                "status": "failed",
+                "raw_status": "call_failed",
+                "duration": 0.0007643749999992622,
+                "start": 1783136405.0077581,
+                "stop": 1783136405.016659,
+                "retries": 0,
+                "file_path": "test_outputs.py",
+                "trace": "def test_report_values():\n        \"\"\"Success criterion 3: /app/report.json contains the correct access-log summary values.\"\"\"\n        data = json.loads(REPORT.read_text())\n>       assert data[\"total_requests\"] == 6\nE       assert 999 == 6\n\n/tests/test_outputs.py:18: AssertionError",
+                "message": "The test failed in the call phase due to an assertion error"
+            }
+        ]
+    }
+}
